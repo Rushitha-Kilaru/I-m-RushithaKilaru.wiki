@@ -1,4 +1,4 @@
-**Introduction to Python & Setting Up python**
+# Introduction to Python & Setting Up python
 
 1. Introduction to Python:
 
